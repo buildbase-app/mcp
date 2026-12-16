@@ -196,6 +196,10 @@ issue. Never paste a token or password.
 
 ## License
 
-The files in this repository are under the [MIT License](LICENSE). The
-BuildBase service itself is governed by the
-[BuildBase Terms](https://www.buildbase.app/legal/terms).
+Source-available, not open source. Copyright (c) 2026 Jagodana LLC. This repository is under the [PolyForm Noncommercial License 1.0.0](LICENSE.md).
+
+- **Free:** reading and learning from the code, and running or changing it for personal use, hobby projects, study, research or testing. Charities, schools, public research bodies and government institutions can use it free too.
+- **Needs a commercial license:** any use by or for a business, including use inside a company, client work, and anything that earns money, such as selling it or running it as a paid service.
+- **Not licensed:** the BuildBase name and logo, which are trademarks of Jagodana LLC. The BuildBase service itself is governed by its own terms.
+
+Copies and forks must keep [LICENSE.md](LICENSE.md) and the `Required Notice:` lines in [NOTICE](NOTICE). For a commercial license, contact Jagodana LLC through [jagodana.com](https://jagodana.com).

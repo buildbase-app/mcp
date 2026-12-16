@@ -7,7 +7,7 @@
   },
   "homepage": "https://docs.buildbase.app/console/ai-agents",
   "repository": "https://github.com/buildbase-app/mcp",
-  "license": "MIT",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "keywords": ["buildbase", "mcp", "saas", "console"],
   "logo": "assets/logo-512.png"
 }
